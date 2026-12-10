@@ -1,16 +1,39 @@
-## Hi there 👋
+<h1 align="center"> Oi, eu sou o Guilherme </h1>
 
-<!--
-**vzpst/vzpst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+Desenvolvedor full-stack em formação
+Estudante de Análise e Desenvolvimento de Sistemas — Uninassau Caxangá
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Gosto de aprender construindo: transformo ideias em projetos reais, documento o que aprendo e uso cada projeto para chegar mais perto da minha primeira vaga como dev.
+
+Compartilhando minha rotina, projetos, dicas e o que estou aprendendo em Java e desenvolvimento web
+Buscando uma vaga full-stack — remota ou presencial em Recife
+
+<br>
+
+## Stacks
+[![My Skills](https://skillicons.dev/icons?i=java,javascript,html,css,nodejs,python,git,github,vscode,docker)](https://skillicons.dev)
+
+<br>
+
+## Projetos em destaque
+
+### VidaSegura IA
+Protótipo acadêmico de monitoramento de postura e possível queda de idosos, no navegador: MoveNet + TensorFlow.js e Random Forest. Painel do cuidador com alertas em tempo real.
+Ver demo: https://vidasegura-snowy.vercel.app
+Repo: https://github.com/vzpst/vidasegura-ia
+
+### Fazenda de Ju
+Jogo educativo em pixel-art que ensina lógica e POO em Java, com 33 missões e simulador.
+Repo: https://github.com/vzpst/fazenda-de-ju
+
+### Pokedex
+Pokédex com TypeScript, Vite e Tailwind.
+Repo: https://github.com/vzpst/pokedex
+
+---
+
+## Fora do GitHub
+- Freela: https://comunidadejorge.com.br/ — site de campanha com captura, página de links, propostas e molduras para foto
+- Instagram dev: dev.arlindo
