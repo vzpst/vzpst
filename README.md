@@ -26,7 +26,7 @@ Repo: https://github.com/vzpst/vidasegura-ia
 
 ### Fazenda Java
 Jogo educativo em pixel-art que ensina lógica e POO em Java, com 33 missões e simulador.
-Repo: [https://github.com/vzpst/fazenda-de-ju](https://github.com/vzpst/fazenda-java)
+Repo: (https://github.com/vzpst/fazenda-java)
 
 ### Pokedex
 Pokédex com TypeScript, Vite e Tailwind.
