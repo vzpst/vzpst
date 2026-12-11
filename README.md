@@ -35,5 +35,5 @@ Repo: https://github.com/vzpst/pokedex
 ---
 
 ## Fora do GitHub
-- Freela: https://comunidadejorge.com.br/ — site de campanha com captura, página de links, propostas e molduras para foto
+- Freela: [https://comunidadejorge.com.br/](https://comunidadejorge.com.br/links.html) — site de campanha com captura, página de links, propostas e molduras para foto
 - Instagram dev: dev.arlindo
