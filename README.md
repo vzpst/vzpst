@@ -24,9 +24,9 @@ Protótipo acadêmico de monitoramento de postura e possível queda de idosos, n
 Ver demo: https://vidasegura-snowy.vercel.app
 Repo: https://github.com/vzpst/vidasegura-ia
 
-### Fazenda de Ju
+### Fazenda Java
 Jogo educativo em pixel-art que ensina lógica e POO em Java, com 33 missões e simulador.
-Repo: https://github.com/vzpst/fazenda-de-ju
+Repo: [https://github.com/vzpst/fazenda-de-ju](https://github.com/vzpst/fazenda-java)
 
 ### Pokedex
 Pokédex com TypeScript, Vite e Tailwind.
